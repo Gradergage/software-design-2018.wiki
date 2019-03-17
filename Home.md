@@ -42,7 +42,7 @@ Welcome to the software-design-2018 wiki!
 
 ## Use-Case
 
-![](file:///C:/Users/Gradergage/Documents/arch/%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA.PNG)
+![](file:///C:/Users/Gradergage/Documents/arch/customer.PNG)
 
 
 

@@ -42,8 +42,6 @@ Welcome to the software-design-2018 wiki!
 
 ## Use-Case
 
-![](file:///C:/Users/Gradergage/Documents/arch/customer.PNG)
-
 
 
 

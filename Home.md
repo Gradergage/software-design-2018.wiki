@@ -48,7 +48,13 @@ Welcome to the software-design-2018 wiki!
 ## Classes
 
 ![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes/classes.PNG)
+
+Заявка представляется в виде структуры (сбор данных из базы данных в json), которая содержит id операторов, работающих над ней, а также дополнительную текстовую информацию
+
 ![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes/system.PNG)
+
+База данных содержит информацию о всех участниках системы, а также заявки. Операторы, включенные в заявку набираются из списка участников
+
 ## Use-Case
 
 ![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/Use-case/scheme.PNG)

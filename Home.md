@@ -39,9 +39,19 @@ Welcome to the software-design-2018 wiki!
   + Назначение операторов заявки в Колл-центре
   + Расчет оборудования операторами Технического отдела
   + Расчет итоговой стоимости и завершение обработки Бухгалетрией
+## Usage
 
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usage/customer.PNG)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usage/call.PNG)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usage/tech.PNG)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usage/buh.PNG)
+## Classes
+
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes/classes.PNG)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes/system.PNG)
 ## Use-Case
 
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/Use-case/scheme.PNG)
 
 
 

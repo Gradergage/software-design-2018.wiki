@@ -55,7 +55,7 @@ Welcome to the software-design-2018 wiki!
 Заказчик регистрируется в **личном кабинете** **системы** с новыми **логином** и **паролем**
 В случае **ошибки** **система** сообщает о ней заказчику. После регистрации заказчик становится **пользователем** **системы** и наследует его функции
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-000.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-001.png)
 
 #### Регистрация заявки
 После **авторизации** **заказчик** создает новую **заявку** на подключение услуг, которая содержит в себе следующую информацию:
@@ -64,51 +64,51 @@ Welcome to the software-design-2018 wiki!
 
 Затем заказчик отправляет **заявку** на обработку
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-001.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-002.png)
 
 #### Оплата заявки
 Если после извещения о том, что заявка была обработана, заказчик решает произвести подключение и оплатить заявку, то он перечисляет **средства** на счет **провайдера**, после чего провайдер приступает к работе
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-002.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-003.png)
 
 #### Отказ от заявки
 В любой момент заказчик может отказаться от **заявки** и направить **запрос** на **отказ** и удаление **заявки** из **системы**
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-003.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-004.png)
 
 ### Оператор Колл-центра
 В **личном кабинете** системы **оператор** видит **заявки**, куратором которых является, а также **заявки** ожидающие назначения операторов
 #### Создание заявки
 После появляения в **системе** новой заявки, оператор удостоверяется в намерениях **заказчика** через его контактные данные (не программный метод), после чего создает внутренний **виртуальный документ**, который содержит информацию, внесенную **заказчиком**, становится **куратором** данного документа а также назначает других **пользователей** системы на обработку **заявки**, а именно: **операторов** технического отдела и отдела бухгалтерии
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-004.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-005.png)
 
 #### Подтверждение заявки 
 При завершении обработки заявки в **отделе** бухгалтерии помечает в **системе** заявку как выполненную, при этом оповещает **заказчика** с помощью средств связи и контактных данных.
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-005.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-006.png)
 
 ### Оператор Технического отдела
 В **личном кабинете** системы **оператор** видит **заявки**, на обработку которых он был назначен
 #### Внесение информации в заявку
 **Оператор** может вносить **информацию** по каждому адресу, приведенному в **заявке**, в текстовом виде
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-006.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-007.png)
 
 #### Завершение этапа обработки
 После внесения всей нужной информации **оператор** помечает заявку как выполненную на данном **этапе**, после чего она переходит на следующий **этап**
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-007.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-008.png)
 
 ### Оператор отдела Бухгалтерии   
 В **личном кабинете** системы **оператор** видит **заявки**, на обработку которых он был назначен
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-008.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-009.png)
 
 #### Внесение информации в заявку
 **Оператор** может вносить **информацию** по каждому адресу, приведенному в **заявке**, в текстовом виде
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-009.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-010.png)
 
 #### Завершение этапа обработки
 После внесения всей нужной информации **оператор** помечает заявку как выполненную на данном **этапе**, после чего она переходит на следующий **этап**

@@ -141,3 +141,5 @@ Welcome to the software-design-2018 wiki!
 ### Диаграмма классов
 
 ![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes.png)
+
+## Динамическая объектная модель предметной области

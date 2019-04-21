@@ -142,4 +142,4 @@ Welcome to the software-design-2018 wiki!
 ## Статическая объектная модель предметной области
 ### Диаграмма классов
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-004.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes.png)

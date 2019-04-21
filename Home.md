@@ -51,7 +51,7 @@ Welcome to the software-design-2018 wiki!
 ### Заказчик
 В **личном кабинете** системы **заказчик** видит **заявки**, которые создал
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usecase.png)
 
 #### Регистрация заявки
 1. **Заказчик** авторизуется в **Личном кабинете**
@@ -75,7 +75,7 @@ Welcome to the software-design-2018 wiki!
 ### Оператор Колл-центра
 В **личном кабинете** системы **оператор** видит **заявки**, куратором которых является, а также **заявки** ожидающие назначения операторов
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-001.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usecase-001.png)
 
 #### Регистрация заявки заявки
 1. **Оператор КЦ** авторизуется в **Личном кабинете**
@@ -96,7 +96,7 @@ Welcome to the software-design-2018 wiki!
 ### Оператор Технического отдела
 В **личном кабинете** системы **оператор** видит **заявки**, на обработку которых он был назначен
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-002.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usecase-002.png)
 
 #### Просмотр активных заявок
 1. **Оператор ТО** авторизуется в **Личном кабинете**
@@ -119,7 +119,7 @@ Welcome to the software-design-2018 wiki!
 ### Оператор отдела монтажа  
 В **личном кабинете** системы **оператор** видит **заявки**, на обработку которых он был назначен
 
-![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/scheme-003.png)
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/usecase-003.png)
 
 #### Просмотр активных заявок
 1. **Оператор МО** авторизуется в **Личном кабинете**

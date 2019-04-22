@@ -143,3 +143,12 @@ Welcome to the software-design-2018 wiki!
 ![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/classes.png)
 
 ## Динамическая объектная модель предметной области
+
+### Заказчик
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/dynamic.png)
+### Оператор КЦ
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/dynamic-001.png)
+### Оператор ТО
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/dynamic-002.png)
+### Оператор МО
+![](https://github.com/Gradergage/software-design-2018/blob/master/wiki/dynamic-003.png)
